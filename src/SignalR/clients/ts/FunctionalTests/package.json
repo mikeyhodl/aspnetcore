@@ -39,7 +39,7 @@
     "ts-node": "^10.9.2",
     "typescript": "^5.0.2",
     "webpack": "^5.94.0",
-    "ws": " ^6.0.0"
+    "ws": "^7.5.14"
   },
   "scripts": {
     "preclean": "cd .. && npm run build",
