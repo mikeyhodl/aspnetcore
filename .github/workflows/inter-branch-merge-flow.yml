@@ -11,4 +11,4 @@ permissions:
 
 jobs:
   Merge:
-    uses: dotnet/arcade/.github/workflows/inter-branch-merge-base.yml@2e48b7dec08004636dc4dd0c58ca40711d5d5834
+    uses: dotnet/arcade/.github/workflows/inter-branch-merge-base.yml@1b0bf138e804a844e1bfb062f8ea6f52106845d7
